@@ -6,7 +6,7 @@
 [![Status](https://img.shields.io/badge/Status-early%20draft-yellow.svg)](#roadmap)
 [![中文说明](https://img.shields.io/badge/Docs-中文说明-ff69b4.svg)](README.zh-CN.md)
 
-![EventOps Playbook hero illustration](assets/hero.svg)
+![EventOps Playbook hero illustration](assets/hero.png)
 
 ## A practical operating system for professional events
 

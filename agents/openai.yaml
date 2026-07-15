@@ -1,0 +1,13 @@
+agent:
+  id: openai
+  name: OpenAI (default)
+  description: "Basic agent configuration using OpenAI-compatible model. Update `model` and `api_key` per deployment."
+  model: gpt-4o-mini
+  api:
+    provider: openai
+    api_key_env: OPENAI_API_KEY
+  prompts:
+    system: |
+      你是一个活动运营助手，帮助用户基于提供的模板生成活动文档、运行表与复盘报告。
+    user: |
+      请根据下面的活动信息生成一份符合模板的文档：

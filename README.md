@@ -16,9 +16,9 @@ Practical templates, checklists and runbooks to help teams plan, execute, and fo
 - [🇨🇳 中文说明](README.zh-CN.md)
 - [📄 License](LICENSE)
 - [🗺️ Roadmap](#roadmap)
- - [📋 Event brief template](assets/templates/event-brief.md)
- - [🕒 Run-of-show template](assets/templates/run-of-show.md)
- - [📊 Post-event review template](assets/templates/post-event-review.md)
+ - [📋 Event brief template](assets/templates/pre-event/event-brief.md)
+ - [🕒 Run-of-show template](assets/templates/on-site/run-of-show.md)
+ - [📊 Post-event review template](assets/templates/post-event/post-event-review.md)
 
 ## Table of contents
 

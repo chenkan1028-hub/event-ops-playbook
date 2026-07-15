@@ -4,9 +4,6 @@
       <stop offset="0%" stop-color="#0ea5a4" />
       <stop offset="100%" stop-color="#6366f1" />
     </linearGradient>
-    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000" flood-opacity="0.4"/>
-    </filter>
   </defs>
 
   <rect width="1200" height="420" rx="28" fill="#071032"/>
@@ -28,11 +25,9 @@
       <text x="48" y="172">Post-event follow-up trackers</text>
     </g>
 
-    <!-- CTA button -->
-    <a href="templates/">
-      <rect x="28" y="190" width="220" height="36" rx="8" fill="url(#g1)" filter="url(#shadow)"/>
-      <text x="68" y="214" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Start with a template</text>
-    </a>
+    <!-- CTA button (static for GitHub SVG rendering) -->
+    <rect x="28" y="190" width="220" height="36" rx="8" fill="url(#g1)"/>
+    <text x="68" y="214" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Start with a template</text>
   </g>
 
   <!-- Right visual: three cards -->

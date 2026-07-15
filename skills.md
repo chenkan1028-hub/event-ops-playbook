@@ -24,6 +24,11 @@
 
 - [ ] 将若干现有模板拆分并迁移到 `skills.md`。
 - [ ] 在 `README.md` 添加 skills 快速链接。
+## 快速链接（模板）
+
+- [活动需求简报（Event Brief）](assets/templates/event-brief.md)
+- [活动执行手册 / Run of Show](assets/templates/run-of-show.md)
+- [活动复盘模板（Post-event Review）](assets/templates/post-event-review.md)
 ---
 name: event-ops-playbook
 description: Plan, coordinate, deliver, and review professional events with reusable workflows, checklists, and templates. Use for conferences, branded forums, executive roundtables, closed-door meetings, workshops, training programs, government or institutional meetings, company visits, research tours, roadshows, investor matchmaking, signing ceremonies, policy briefings, and ecosystem events; especially when creating an event brief, reverse timeline, responsibility matrix, invitation or registration plan, guest and speaker coordination pack, run of show, venue and materials checklist, risk register, meeting minutes, event report, follow-up tracker, or post-event retrospective.

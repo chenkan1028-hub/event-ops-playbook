@@ -6,13 +6,9 @@
 [![Status](https://img.shields.io/badge/Status-early%20draft-yellow.svg)](#roadmap)
 [![中文说明](https://img.shields.io/badge/Docs-中文说明-ff69b4.svg)](README.zh-CN.md)
 
-![EventOps Playbook hero illustration](assets/hero.png)
+**EventOps Playbook — A practical operating system for professional events.**
 
-## A practical operating system for professional events
-
-EventOps Playbook helps teams turn event planning from ad hoc coordination into a repeatable system. It brings together field-tested workflows, templates, checklists, and lessons learned from forums, workshops, roundtables, company visits, roadshows, signing ceremonies, and other professional events.
-
-Whether you are running a small executive meeting or a large public-facing program, this repository is designed to support your team from the first planning decision to post-event follow-up.
+Practical templates, checklists and runbooks to help teams plan, execute, and follow up on professional events. Use the quick links below to jump straight to templates, the Chinese documentation, or the project roadmap.
 
 ### Quick links
 
